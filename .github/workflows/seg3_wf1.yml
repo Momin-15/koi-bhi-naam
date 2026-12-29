@@ -7,3 +7,8 @@ jobs:
     steps:
       - name: Welcome Step
         run: echo "Welcome to the very first wf"
+  job02:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Second step
+        run: echo "Welcome to 2nd wf"
